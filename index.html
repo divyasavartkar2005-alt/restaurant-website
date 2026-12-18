@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Spice Villa | Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="logo">
+        Spice Villa
+    </div>
+
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#menu">Menu</a>
+
+        <a href="#reviews">Reviews</a>
+
+        <a href="#contact">Contact</a>
+        <button type="button" class="admin-nav-button" onclick="openAdminDashboard()">Admin</button>
+
+    </nav>
+
+
+    <button class="cart-button">
+
+        🛒 Cart
+
+        <span id="cart-count">
+            0
+        </span>
+
+    </button>
+
+</header>
+
+
+
+<!-- =====================================================
+     HOME
+===================================================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="section-subtitle">
+            WELCOME TO SPICE VILLA
+        </p>
+
+
+        <h1>
+            Taste The Love<br>
+            In Every Bite.
+        </h1>
+
+
+        <p class="hero-text">
+
+            Authentic flavours, fresh ingredients
+            and unforgettable food experiences
+            made specially for food lovers.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="primary-btn">
+                Explore Menu
+            </a>
+
+
+            <a href="#contact" class="secondary-btn">
+                Reserve a Table
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+            alt="Spice Villa Restaurant">
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section id="about" class="about-section">
+
+    <div class="about-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85"
+            alt="Spice Villa Restaurant Interior">
+
+    </div>
+
+
+    <div class="about-content">
+
+        <p class="section-subtitle">
+            ABOUT SPICE VILLA
+        </p>
+
+
+        <h2>
+            A Place Where<br>
+            Food Feels Like Home
+        </h2>
+
+
+        <p>
+
+            At Spice Villa, we believe that great food
+            brings people together.
+
+        </p>
+
+
+        <p>
+
+            From traditional Indian flavours to modern
+            favourites, every dish is prepared with
+            fresh ingredients, authentic spices and
+            lots of love.
+
+        </p>
+
+
+        <div class="about-features">
+
+            <div>
+                <strong>10+</strong>
+                <span>Years Experience</span>
+            </div>
+
+
+            <div>
+                <strong>50+</strong>
+                <span>Delicious Dishes</span>
+            </div>
+
+
+            <div>
+                <strong>5K+</strong>
+                <span>Happy Foodies</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MENU
+===================================================== -->
+
+<section id="menu" class="menu-section">
+
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">
+            OUR SPECIAL MENU
+        </p>
+
+
+        <h2>
+            Explore Our Menu
+        </h2>
+
+
+        <p>
+
+            Choose your favourite category and discover
+            delicious dishes prepared specially for you.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- MENU CATEGORIES -->
+
+    <div class="menu-categories">
+
+        <button
+            class="category active"
+            data-category="all">
+
+            All
+
+        </button>
+
+
+        <button
+            class="category"
+            data-category="starter">
+
+            🥗 Starters
+
+        </button>
+
+
+        <button
+            class="category"
+            data-category="pizza">
+
+            🍕
+
+            Pizza
+
+        </button>
+
+
+        <button
+            class="category"
+            data-category="main">
+
+            🍛
+
+            Main Course
+
+        </button>
+
+
+        <button
+            class="category"
+            data-category="dessert">
+
+            🍰
+
+            Desserts
+
+        </button>
+
+
+        <button
+            class="category"
+            data-category="drink">
+
+            🥤
+
+            Drinks
+
+        </button>
+
+    </div>
+
+
+
+    <!-- FOOD CARDS -->
+
+    <div class="menu-container">
+
+
+        <!-- ================= STARTERS ================= -->
+
+
+        <div
+            class="food-card"
+            data-category="starter">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=85"
+                    alt="Paneer Tikka">
+
+                <span class="food-tag">
+                    Popular
+                </span>
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Paneer Tikka
+                </h3>
+
+
+                <p>
+
+                    Soft paneer marinated with Indian
+                    spices and grilled to perfection.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹229
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Paneer Tikka', 229)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="starter">
+
+            <div class="food-image">
+
+               <img
+    src="https://images.pexels.com/photos/30021858/pexels-photo-30021858.jpeg?auto=compress&cs=tinysrgb&w=800"
+    alt="Chicken Tikka">
+
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Chicken Tikka
+                </h3>
+
+
+                <p>
+
+                    Juicy chicken pieces grilled with
+                    aromatic Indian spices.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹259
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Chicken Tikka', 259)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="starter">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85"
+                    alt="Spring Rolls">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Veg Spring Rolls
+                </h3>
+
+
+                <p>
+
+                    Crispy rolls filled with fresh
+                    vegetables and delicious seasoning.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹149
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Veg Spring Rolls', 149)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= PIZZA ================= -->
+
+
+        <div
+            class="food-card"
+            data-category="pizza">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=85"
+                    alt="Margherita Pizza">
+
+                <span class="food-tag">
+                    Bestseller
+                </span>
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Margherita Pizza
+                </h3>
+
+
+                <p>
+
+                    Classic pizza with tomato sauce,
+                    mozzarella and fresh basil.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹199
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Margherita Pizza', 199)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="pizza">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85"
+                    alt="Pepperoni Pizza">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Spicy Pepperoni Pizza
+                </h3>
+
+
+                <p>
+
+                    Loaded with cheese, pepperoni
+                    and spicy herbs.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹299
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Spicy Pepperoni Pizza', 299)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="pizza">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=800&q=85"
+                    alt="Cheese Pizza">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Double Cheese Pizza
+                </h3>
+
+
+                <p>
+
+                    Extra cheesy pizza with creamy
+                    mozzarella and Italian herbs.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹249
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Double Cheese Pizza', 249)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= MAIN COURSE ================= -->
+
+
+        <div
+            class="food-card"
+            data-category="main">
+
+            <div class="food-image">
+
+                <img
+    src="https://images.pexels.com/photos/12737817/pexels-photo-12737817.jpeg?auto=compress&cs=tinysrgb&w=800"
+    alt="Chicken Biryani">
+
+                <span class="food-tag">
+                    Special
+                </span>
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Chicken Biryani
+                </h3>
+
+
+                <p>
+
+                    Aromatic basmati rice cooked with
+                    tender chicken and authentic spices.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹249
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Chicken Biryani', 249)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="main">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=85"
+                    alt="Indian Thali">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Special Veg Thali
+                </h3>
+
+
+                <p>
+
+                    Complete Indian meal with vegetables,
+                    dal, roti, rice and dessert.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹249
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Special Veg Thali', 249)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="main">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=85"
+                    alt="Samosa">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Butter Chicken
+                </h3>
+
+
+                <p>
+
+                    Creamy tomato gravy with tender
+                    chicken and aromatic spices.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹279
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Butter Chicken', 279)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= DESSERTS ================= -->
+
+
+        <div
+            class="food-card"
+            data-category="dessert">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85"
+                    alt="Chocolate Cake">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Chocolate Cake
+                </h3>
+
+
+                <p>
+
+                    Rich and soft chocolate cake topped
+                    with creamy chocolate frosting.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹149
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Chocolate Cake', 149)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="dessert">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85"
+                    alt="Donuts">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Chocolate Donuts
+                </h3>
+
+
+                <p>
+
+                    Soft delicious donuts covered
+                    with chocolate glaze.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹129
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Chocolate Donuts', 129)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="dessert">
+
+            <div class="food-image">
+
+                <img
+    src="https://images.pexels.com/photos/11887844/pexels-photo-11887844.jpeg?auto=compress&cs=tinysrgb&w=800"
+    alt="Gulab Jamun">
+
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Gulab Jamun
+                </h3>
+
+
+                <p>
+
+                    Soft and warm gulab jamun served
+                    with delicious sweet syrup.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹99
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Gulab Jamun', 99)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= DRINKS ================= -->
+
+
+        <div
+            class="food-card"
+            data-category="drink">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85"
+                    alt="Cold Coffee">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Cold Coffee
+                </h3>
+
+
+                <p>
+
+                    Creamy chilled coffee with a rich
+                    chocolate finish.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹119
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Cold Coffee', 119)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="drink">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=85"
+                    alt="Fresh Lime Soda">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Fresh Lime Soda
+                </h3>
+
+
+                <p>
+
+                    Refreshing lime soda with a perfect
+                    sweet and tangy flavour.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹79
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Fresh Lime Soda', 79)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+            class="food-card"
+            data-category="drink">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=85"
+                    alt="Chocolate Milkshake">
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Chocolate Milkshake
+                </h3>
+
+
+                <p>
+
+                    Thick creamy milkshake topped with
+                    chocolate and whipped cream.
+
+                </p>
+
+
+                <div class="food-bottom">
+
+                    <strong>
+                        ₹149
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Chocolate Milkshake', 149)">
+
+                        Add +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     REVIEWS
+===================================================== -->
+
+<section id="reviews" class="reviews-section">
+
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">
+            FOODIE REVIEWS
+        </p>
+
+
+        <h2>
+            What Our Foodies Say
+        </h2>
+
+
+        <p>
+
+            Real experiences from people who love
+            good food.
+
+        </p>
+
+    </div>
+
+
+    <div class="reviews-container">
+
+
+        <div class="review-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <h3>
+                Excellent
+            </h3>
+
+            <p>
+
+                "The pizza was absolutely amazing!
+                Fresh, cheesy and full of flavour."
+
+            </p>
+
+            <strong>
+                — Rahul
+            </strong>
+
+        </div>
+
+
+
+        <div class="review-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <h3>
+                Loved It
+            </h3>
+
+            <p>
+
+                "Paneer tikka and biryani were delicious.
+                Definitely coming back again!"
+
+            </p>
+
+            <strong>
+                — Sneha
+            </strong>
+
+        </div>
+
+
+
+        <div class="review-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐
+            </div>
+
+            <h3>
+                Very Good
+            </h3>
+
+            <p>
+
+                "Beautiful ambience, friendly service
+                and really tasty food."
+
+            </p>
+
+            <strong>
+                — Aditya
+            </strong>
+
+        </div>
+
+
+
+        <div class="review-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <h3>
+                Foodie Favourite
+            </h3>
+
+            <p>
+
+                "Chocolate cake and cold coffee were
+                the perfect ending to our dinner."
+
+            </p>
+
+            <strong>
+                — Priya
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RESERVATION
+===================================================== -->
+
+<section class="reservation-section">
+
+
+    <div class="reservation-content">
+
+        <p class="section-subtitle">
+            RESERVE YOUR TABLE
+        </p>
+
+
+        <h2>
+            Make Your Evening Special
+        </h2>
+
+
+        <p>
+
+            Book your table and enjoy a memorable
+            dining experience at Spice Villa.
+
+        </p>
+
+    </div>
+
+
+    <div class="reservation-box">
+
+        <form id="reservation-form">
+
+
+            <input
+                type="text"
+                name="customerName" placeholder="Your Name"
+                required>
+
+
+            <input
+                type="tel"
+                name="phone" placeholder="Phone Number"
+                required>
+
+
+            <input
+                type="date"
+                name="reservationDate"
+                required>
+
+
+            <select name="guests" required>
+
+                <option value="">
+                    Select Guests
+                </option>
+
+                <option>
+                    1 Guest
+                </option>
+
+                <option>
+                    2 Guests
+                </option>
+
+                <option>
+                    3 Guests
+                </option>
+
+                <option>
+                    4 Guests
+                </option>
+
+                <option>
+                    5+ Guests
+                </option>
+
+            </select>
+
+
+            <button
+                type="submit"
+                class="primary-btn">
+
+                Reserve Table
+
+            </button>
+
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="contact" class="contact-section">
+
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">
+            GET IN TOUCH
+        </p>
+
+
+        <h2>
+            Contact Spice Villa
+        </h2>
+
+
+        <p>
+
+            We'd love to hear from you.
+
+        </p>
+
+    </div>
+
+
+    <div class="contact-container">
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                📍
+            </div>
+
+
+            <h3>
+                Visit Us
+            </h3>
+
+
+            <p>
+
+                MG Road,<br>
+                Pune, Maharashtra
+
+            </p>
+
+        </div>
+
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                📞
+            </div>
+
+
+            <h3>
+                Call Us
+            </h3>
+
+
+            <p>
+                +91 98765 43210
+            </p>
+
+        </div>
+
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                ✉️
+            </div>
+
+
+            <h3>
+                Email Us
+            </h3>
+
+
+            <p>
+                spicevilla@gmail.com
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ADMIN DASHBOARD -->
+<section id="admin-dashboard" class="admin-dashboard" hidden>
+  <div class="admin-header">
+    <div>
+      <p class="section-subtitle">SPICE VILLA MANAGEMENT</p>
+      <h2>Admin Dashboard</h2>
+      <p>Manage table reservations and customer food orders.</p>
+    </div>
+    <button type="button" class="admin-close" onclick="closeAdminDashboard()" aria-label="Close dashboard">×</button>
+  </div>
+  <div class="admin-stats">
+    <div class="admin-stat"><span>Total Reservations</span><strong id="admin-reservation-count">0</strong></div>
+    <div class="admin-stat"><span>Total Orders</span><strong id="admin-order-count">0</strong></div>
+    <div class="admin-stat"><span>Items Ordered</span><strong id="admin-item-count">0</strong></div>
+  </div>
+  <div class="admin-panel">
+    <div class="admin-panel-heading"><h3>Table Reservations</h3><button type="button" class="admin-clear" onclick="clearAdminReservations()">Clear Reservations</button></div>
+    <div class="admin-table-wrap"><table class="admin-table">
+      <thead><tr><th>Customer</th><th>Phone</th><th>Date</th><th>Guests</th><th>Booked At</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody id="admin-reservations-body"><tr><td colspan="7" class="admin-empty">No reservations yet.</td></tr></tbody>
+    </table></div>
+  </div>
+  <div class="admin-panel">
+    <div class="admin-panel-heading"><h3>Food Orders</h3><button type="button" class="admin-clear" onclick="clearAdminOrders()">Clear Orders</button></div>
+    <div class="admin-table-wrap"><table class="admin-table">
+      <thead><tr><th>Order ID</th><th>Customer Name</th><th>Phone</th><th>Delivery Address</th><th>Items</th><th>Total</th><th>Ordered At</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody id="admin-orders-body"><tr><td colspan="9" class="admin-empty">No orders yet.</td></tr></tbody>
+    </table></div>
+  </div>
+  <p class="admin-note">Demo dashboard: data is stored in this browser using localStorage. It is not a secure, multi-user admin system.</p>
+</section>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+
+    <div class="footer-logo">
+        Spice Villa
+    </div>
+
+
+    <p>
+        Delicious food. Beautiful memories.
+    </p>
+
+
+    <div class="footer-links">
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+        <a href="#menu">
+            Menu
+        </a>
+
+        <a href="#reviews">
+            Reviews
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </div>
+
+
+    <p class="copyright">
+
+        © 2026 Spice Villa.
+        All Rights Reserved.
+
+    </p>
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
